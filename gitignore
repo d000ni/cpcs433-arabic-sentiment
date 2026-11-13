@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Raw dataset (do not upload)
+data/raw/
+
+# OS files
+.DS_Store
+Thumbs.db
