@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+pyarabic
+jupyter
+# Pair B: choose ONE deep learning library
+tensorflow
+# torch
+# L3 lemmatization: agree with the team on ONE tool, then uncomment
+# camel-tools
