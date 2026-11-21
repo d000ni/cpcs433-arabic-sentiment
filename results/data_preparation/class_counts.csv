@@ -1,0 +1,5 @@
+﻿Sentiment_label,Train,Validation,Test
+Negative,5076,1088,1088
+Neutral,4878,1045,1045
+Positive,2974,638,638
+Total,12928,2771,2771

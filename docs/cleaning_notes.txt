@@ -1,0 +1,43 @@
+CPCS433 / ArSAS — Dataset Preparation Notes
+
+Dataset: ArSAS (ArSAS..txt from ArSAS.zip)
+Original rows: 21064
+Target: Sentiment_label (Negative / Neutral / Positive)
+Original text retained; progressive text preprocessing L0–L3 is handled separately.
+
+Decisions:
+- Exclude Mixed (not part of the three-class classification task).
+- Remove missing/empty Tweet_text values.
+- Keep rows with Sentiment_label_confidence >= 0.60.
+- Remove all rows with conflicting sentiment labels for the same Tweet_ID.
+- Remove all rows with conflicting sentiment labels for the same stripped Tweet_text.
+- For remaining duplicated IDs/texts, keep highest-confidence row (stable original order breaks ties).
+- Use fixed stratified train/validation/test split: 70/15/15, random_state=42.
+- All models and preprocessing conditions must reuse identical split membership.
+
+NOTE: The confidence threshold, duplicate policy and split ratio are proposed choices;
+confirm them with the whole group before training the final SVM/BiLSTM models.
+
+Row counts per step:
+- Original: 21064
+- After excluding Mixed: 19762
+- After missing-text removal: 19762
+- After confidence filtering: 18811
+- After conflicting IDs: 18759
+- After conflicting texts: 18751
+- After duplicate ID removal: 18483
+- After duplicate text removal: 18470
+
+Final label counts:
+Sentiment_label
+Negative    7252
+Neutral     6968
+Positive    4250
+
+Split class counts:
+                 Train  Validation  Test
+Sentiment_label                         
+Negative          5076        1088  1088
+Neutral           4878        1045  1045
+Positive          2974         638   638
+Total            12928        2771  2771
