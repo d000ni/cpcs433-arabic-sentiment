@@ -8,5 +8,4 @@ jupyter
 # Pair B: choose ONE deep learning library
 tensorflow
 # torch
-# L3 lemmatization: agree with the team on ONE tool, then uncomment
-# camel-tools
+camel-tools==1.6.0
