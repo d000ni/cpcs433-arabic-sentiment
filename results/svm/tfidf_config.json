@@ -1,0 +1,18 @@
+{
+    "vectorizer": "TfidfVectorizer",
+    "parameters": {
+        "lowercase": false,
+        "token_pattern": "\\S+",
+        "ngram_range": [
+            1,
+            2
+        ],
+        "min_df": 1,
+        "use_idf": true,
+        "smooth_idf": true,
+        "sublinear_tf": false,
+        "norm": "l2"
+    },
+    "fit_partition": "train",
+    "sklearn_version": "1.9.1"
+}

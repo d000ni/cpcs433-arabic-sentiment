@@ -1,0 +1,5 @@
+Level,Training Samples,Validation Samples,Vocabulary Size,Sparsity (%)
+L0,12784,2740,231812,99.9842
+L1,12784,2740,215476,99.9821
+L2,12784,2740,205353,99.9812
+L3,12784,2740,156827,99.9743
