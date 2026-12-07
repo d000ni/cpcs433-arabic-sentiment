@@ -1,0 +1,17 @@
+C,class_weight,val_macro_f1
+5.0,None,0.765607
+5.0,balanced,0.765159
+1.0,balanced,0.764337
+2.0,balanced,0.76431
+2.0,None,0.76396
+10.0,balanced,0.760948
+10.0,None,0.760645
+1.0,None,0.760495
+0.5,balanced,0.756955
+0.5,None,0.752337
+0.1,balanced,0.733783
+0.1,None,0.72222
+0.05,balanced,0.720122
+0.05,None,0.690914
+0.01,balanced,0.661451
+0.01,None,0.612158

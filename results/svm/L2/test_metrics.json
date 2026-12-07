@@ -1,0 +1,31 @@
+{
+  "model": "SVM",
+  "pair": "Pair A",
+  "level": "L2",
+  "split": "test",
+  "macro_f1": 0.778115,
+  "accuracy": 0.792701,
+  "macro_precision": 0.782892,
+  "macro_recall": 0.774802,
+  "per_class": {
+    "negative": {
+      "precision": 0.824156,
+      "recall": 0.858464,
+      "f1": 0.840961,
+      "support": 1081
+    },
+    "neutral": {
+      "precision": 0.791188,
+      "recall": 0.803502,
+      "f1": 0.797297,
+      "support": 1028
+    },
+    "positive": {
+      "precision": 0.733333,
+      "recall": 0.662441,
+      "f1": 0.696087,
+      "support": 631
+    }
+  },
+  "notes": "LinearSVC C=5.0, class_weight=None, seed=42"
+}

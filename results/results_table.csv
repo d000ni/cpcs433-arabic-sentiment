@@ -1,12 +1,12 @@
-run_id,timestamp_utc,model,pair,level,split,macro_f1,accuracy,macro_precision,macro_recall,f1_negative,f1_neutral,f1_positive,precision_negative,precision_neutral,precision_positive,recall_negative,recall_neutral,recall_positive,notes
-SVM_L0_validation,,SVM,Pair A,L0,validation,,,,,,,,,,,,,,
-SVM_L0_test,,SVM,Pair A,L0,test,,,,,,,,,,,,,,
-SVM_L1_validation,,SVM,Pair A,L1,validation,,,,,,,,,,,,,,
-SVM_L1_test,,SVM,Pair A,L1,test,,,,,,,,,,,,,,
-SVM_L2_validation,,SVM,Pair A,L2,validation,,,,,,,,,,,,,,
-SVM_L2_test,,SVM,Pair A,L2,test,,,,,,,,,,,,,,
-SVM_L3_validation,,SVM,Pair A,L3,validation,,,,,,,,,,,,,,
-SVM_L3_test,,SVM,Pair A,L3,test,,,,,,,,,,,,,,
+﻿run_id,timestamp_utc,model,pair,level,split,macro_f1,accuracy,macro_precision,macro_recall,f1_negative,f1_neutral,f1_positive,precision_negative,precision_neutral,precision_positive,recall_negative,recall_neutral,recall_positive,notes
+SVM_L0_validation,2026-12-07 23:16:49,SVM,Pair A,L0,validation,0.765607,0.781387,0.77359,0.761072,0.823582,0.792969,0.680272,0.789966,0.79686,0.733945,0.860185,0.789116,0.633914,"LinearSVC C=5.0, class_weight=None, seed=42"
+SVM_L0_test,2026-12-07 23:16:50,SVM,Pair A,L0,test,0.768401,0.786496,0.774899,0.764736,0.838881,0.796278,0.670042,0.806314,0.801775,0.716606,0.874191,0.790856,0.62916,"LinearSVC C=5.0, class_weight=None, seed=42"
+SVM_L1_validation,2026-12-07 23:16:51,SVM,Pair A,L1,validation,0.780162,0.793066,0.786878,0.775738,0.830309,0.801914,0.708263,0.814057,0.789821,0.756757,0.847222,0.814383,0.66561,"LinearSVC C=5.0, class_weight=None, seed=42"
+SVM_L1_test,2026-12-07 23:16:51,SVM,Pair A,L1,test,0.774004,0.790146,0.779352,0.770477,0.843395,0.794626,0.68399,0.827986,0.784091,0.725979,0.859389,0.805447,0.646593,"LinearSVC C=5.0, class_weight=None, seed=42"
+SVM_L2_validation,2026-12-07 23:16:52,SVM,Pair A,L2,validation,0.782004,0.795255,0.78832,0.777795,0.836512,0.80134,0.708158,0.820856,0.789623,0.75448,0.852778,0.813411,0.667195,"LinearSVC C=5.0, class_weight=None, seed=42"
+SVM_L2_test,2026-12-07 23:16:52,SVM,Pair A,L2,test,0.778115,0.792701,0.782892,0.774802,0.840961,0.797297,0.696087,0.824156,0.791188,0.733333,0.858464,0.803502,0.662441,"LinearSVC C=5.0, class_weight=None, seed=42"
+SVM_L3_validation,2026-12-07 23:16:53,SVM,Pair A,L3,validation,0.79302,0.805109,0.797672,0.789627,0.848568,0.805783,0.72471,0.83378,0.799235,0.76,0.863889,0.812439,0.692552,"LinearSVC C=5.0, class_weight=None, seed=42"
+SVM_L3_test,2026-12-07 23:16:53,SVM,Pair A,L3,test,0.794673,0.808759,0.799837,0.791075,0.857663,0.810759,0.715596,0.84347,0.800759,0.755282,0.87234,0.821012,0.679873,"LinearSVC C=5.0, class_weight=None, seed=42"
 BiLSTM_L0_validation,,BiLSTM,Pair B,L0,validation,,,,,,,,,,,,,,
 BiLSTM_L0_test,,BiLSTM,Pair B,L0,test,,,,,,,,,,,,,,
 BiLSTM_L1_validation,,BiLSTM,Pair B,L1,validation,,,,,,,,,,,,,,
