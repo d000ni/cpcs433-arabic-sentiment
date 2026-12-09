@@ -1,0 +1,61 @@
+﻿level,#Tweet_ID,true_label,svm_prediction,bilstm_prediction,case
+L0,926534426389090306,Negative,Negative,Neutral,SVM only correct
+L0,926574274080641024,Negative,Negative,Positive,SVM only correct
+L0,926577333053607936,Negative,Negative,Positive,SVM only correct
+L0,926759131444326402,Negative,Negative,Neutral,SVM only correct
+L0,926874466784866304,Neutral,Neutral,Positive,SVM only correct
+L0,926573985697026049,Negative,Neutral,Negative,BiLSTM only correct
+L0,927079558481960960,Positive,Neutral,Positive,BiLSTM only correct
+L0,927083649979252736,Neutral,Negative,Neutral,BiLSTM only correct
+L0,927121223645040640,Positive,Neutral,Positive,BiLSTM only correct
+L0,927462597431058432,Negative,Positive,Negative,BiLSTM only correct
+L0,926551474938707968,Neutral,Negative,Negative,Both wrong
+L0,926555873153044480,Neutral,Positive,Positive,Both wrong
+L0,926616244278702080,Negative,Neutral,Neutral,Both wrong
+L0,926629811497373696,Negative,Neutral,Neutral,Both wrong
+L0,926713922916421632,Negative,Neutral,Neutral,Both wrong
+L1,926534426389090306,Negative,Negative,Neutral,SVM only correct
+L1,926759131444326402,Negative,Negative,Neutral,SVM only correct
+L1,926874466784866304,Neutral,Neutral,Positive,SVM only correct
+L1,926889393872424961,Neutral,Neutral,Positive,SVM only correct
+L1,926906990500171778,Positive,Positive,Negative,SVM only correct
+L1,926573985697026049,Negative,Neutral,Negative,BiLSTM only correct
+L1,926870007174217729,Positive,Neutral,Positive,BiLSTM only correct
+L1,926881116627271681,Neutral,Positive,Neutral,BiLSTM only correct
+L1,926887450299064320,Positive,Neutral,Positive,BiLSTM only correct
+L1,926888812701249536,Positive,Neutral,Positive,BiLSTM only correct
+L1,926551474938707968,Neutral,Negative,Negative,Both wrong
+L1,926555873153044480,Neutral,Positive,Positive,Both wrong
+L1,926577333053607936,Negative,Positive,Positive,Both wrong
+L1,926616244278702080,Negative,Neutral,Neutral,Both wrong
+L1,926629811497373696,Negative,Neutral,Neutral,Both wrong
+L2,926759131444326402,Negative,Negative,Neutral,SVM only correct
+L2,926782371105591296,Negative,Negative,Positive,SVM only correct
+L2,926889393872424961,Neutral,Neutral,Positive,SVM only correct
+L2,926899723851714560,Neutral,Neutral,Positive,SVM only correct
+L2,926968356988751872,Negative,Negative,Positive,SVM only correct
+L2,926573985697026049,Negative,Neutral,Negative,BiLSTM only correct
+L2,926888812701249536,Positive,Neutral,Positive,BiLSTM only correct
+L2,926889388470136832,Neutral,Positive,Neutral,BiLSTM only correct
+L2,926919087271313408,Positive,Neutral,Positive,BiLSTM only correct
+L2,926936460648960001,Neutral,Positive,Neutral,BiLSTM only correct
+L2,926551474938707968,Neutral,Negative,Negative,Both wrong
+L2,926555873153044480,Neutral,Positive,Positive,Both wrong
+L2,926577333053607936,Negative,Positive,Positive,Both wrong
+L2,926616244278702080,Negative,Neutral,Neutral,Both wrong
+L2,926629811497373696,Negative,Neutral,Neutral,Both wrong
+L3,926534426389090306,Negative,Negative,Neutral,SVM only correct
+L3,926577333053607936,Negative,Negative,Positive,SVM only correct
+L3,926851198409428992,Neutral,Neutral,Positive,SVM only correct
+L3,926865723988856833,Neutral,Neutral,Negative,SVM only correct
+L3,926887450299064320,Positive,Positive,Neutral,SVM only correct
+L3,926573985697026049,Negative,Neutral,Negative,BiLSTM only correct
+L3,926870007174217729,Positive,Neutral,Positive,BiLSTM only correct
+L3,926889388470136832,Neutral,Positive,Neutral,BiLSTM only correct
+L3,926919087271313408,Positive,Neutral,Positive,BiLSTM only correct
+L3,927073631863263232,Neutral,Positive,Neutral,BiLSTM only correct
+L3,926616244278702080,Negative,Neutral,Neutral,Both wrong
+L3,926629811497373696,Negative,Neutral,Neutral,Both wrong
+L3,926713922916421632,Negative,Neutral,Neutral,Both wrong
+L3,926759131444326402,Negative,Neutral,Neutral,Both wrong
+L3,926762733780967424,Neutral,Negative,Negative,Both wrong

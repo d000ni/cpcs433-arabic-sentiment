@@ -1,0 +1,17 @@
+﻿#Tweet_ID,level,true_label,svm_prediction,bilstm_prediction,paraphrased_observation
+927496650955935744,L0,Positive,Positive,Positive,Praise of a football player and his suitability for an award; BiLSTM changed from correct at L0–L2 to neutral at L3.
+927496650955935744,L1,Positive,Positive,Positive,Praise of a football player and his suitability for an award; BiLSTM changed from correct at L0–L2 to neutral at L3.
+927496650955935744,L2,Positive,Positive,Positive,Praise of a football player and his suitability for an award; BiLSTM changed from correct at L0–L2 to neutral at L3.
+927496650955935744,L3,Positive,Positive,Neutral,Praise of a football player and his suitability for an award; BiLSTM changed from correct at L0–L2 to neutral at L3.
+929654726429432960,L0,Negative,Positive,Negative,"Apparently sarcastic thanks about not being aware of a national team's match; BiLSTM matched the annotation at every level, unlike SVM."
+929654726429432960,L1,Negative,Positive,Negative,"Apparently sarcastic thanks about not being aware of a national team's match; BiLSTM matched the annotation at every level, unlike SVM."
+929654726429432960,L2,Negative,Positive,Negative,"Apparently sarcastic thanks about not being aware of a national team's match; BiLSTM matched the annotation at every level, unlike SVM."
+929654726429432960,L3,Negative,Positive,Negative,"Apparently sarcastic thanks about not being aware of a national team's match; BiLSTM matched the annotation at every level, unlike SVM."
+927963397349658625,L0,Neutral,Positive,Positive,Attributed statement about a football player's award prospects; both models predicted positive at all levels.
+927963397349658625,L1,Neutral,Positive,Positive,Attributed statement about a football player's award prospects; both models predicted positive at all levels.
+927963397349658625,L2,Neutral,Positive,Positive,Attributed statement about a football player's award prospects; both models predicted positive at all levels.
+927963397349658625,L3,Neutral,Positive,Positive,Attributed statement about a football player's award prospects; both models predicted positive at all levels.
+926949694235992074,L0,Positive,Neutral,Neutral,"Praise and thanks directed at football players; both models predicted neutral at L3, although BiLSTM was correct at L2."
+926949694235992074,L1,Positive,Neutral,Neutral,"Praise and thanks directed at football players; both models predicted neutral at L3, although BiLSTM was correct at L2."
+926949694235992074,L2,Positive,Neutral,Positive,"Praise and thanks directed at football players; both models predicted neutral at L3, although BiLSTM was correct at L2."
+926949694235992074,L3,Positive,Neutral,Neutral,"Praise and thanks directed at football players; both models predicted neutral at L3, although BiLSTM was correct at L2."
