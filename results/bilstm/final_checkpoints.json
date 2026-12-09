@@ -1,0 +1,25 @@
+{
+  "tuning_sha256": "94ea3ccd14d21d1c40888e8f6480f79f867ace415ce7b7e0fa9ff6bd9c2406fc",
+  "levels": {
+    "L0": {
+      "best_model.keras": "83c8dd19f2b7a80587592e083a2c080163c0030fdd450664e008c24274eb6d10",
+      "vocab.json": "e4f31232e4a4896cb39d1b5bde4f31798879d6546525fe15a740c640109aead6",
+      "config.json": "7774305911a72c6d4e966f4e7dc48da7015888dcdb96324f4cf1d9c01dcbdb45"
+    },
+    "L1": {
+      "best_model.keras": "d74472c81bc59dafccdbf9cf1cd93f6a7adb62c00c4a2fc31aac6a20bd8e7e06",
+      "vocab.json": "cdda46cc422a2e013f502a3eb3e95c156323188677eee692b2d3a5b4cc6e6a3c",
+      "config.json": "8348ca480267e5bef10b5d7fb8b5baf4bfeef4da3b7f0003d6483ac018ed61c3"
+    },
+    "L2": {
+      "best_model.keras": "f92422213811f97ddadb20de44ef498a0be6aa03d1908e7e3c7b66ba1146a8d4",
+      "vocab.json": "f4a0d3e4f6280cbf48aa93d59d8ff4aced50d5ee36524ccc5d41a454c50437df",
+      "config.json": "457e08d12536b30ee00a0d1ce74080edae1797b99d87f8adf6d04558e6b44e74"
+    },
+    "L3": {
+      "best_model.keras": "5a99340ed69149913f6a4684d9133e6cb52b7e3d64eec03fee90d002e4f937f1",
+      "vocab.json": "35cdaeb040f5927409b6a1ad7bc954d789e854b8d53e3fbb926f0e04fd5bcc00",
+      "config.json": "7ba3b1ce5a152ce27251d72e9404d62c0434e702f731d9d6f73505b65be466b6"
+    }
+  }
+}

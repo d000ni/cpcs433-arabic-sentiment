@@ -7,11 +7,11 @@ SVM_L2_validation,2026-12-07 23:16:52,SVM,Pair A,L2,validation,0.782004,0.795255
 SVM_L2_test,2026-12-07 23:16:52,SVM,Pair A,L2,test,0.778115,0.792701,0.782892,0.774802,0.840961,0.797297,0.696087,0.824156,0.791188,0.733333,0.858464,0.803502,0.662441,"LinearSVC C=5.0, class_weight=None, seed=42"
 SVM_L3_validation,2026-12-07 23:16:53,SVM,Pair A,L3,validation,0.79302,0.805109,0.797672,0.789627,0.848568,0.805783,0.72471,0.83378,0.799235,0.76,0.863889,0.812439,0.692552,"LinearSVC C=5.0, class_weight=None, seed=42"
 SVM_L3_test,2026-12-07 23:16:53,SVM,Pair A,L3,test,0.794673,0.808759,0.799837,0.791075,0.857663,0.810759,0.715596,0.84347,0.800759,0.755282,0.87234,0.821012,0.679873,"LinearSVC C=5.0, class_weight=None, seed=42"
-BiLSTM_L0_validation,,BiLSTM,Pair B,L0,validation,,,,,,,,,,,,,,
-BiLSTM_L0_test,,BiLSTM,Pair B,L0,test,,,,,,,,,,,,,,
-BiLSTM_L1_validation,,BiLSTM,Pair B,L1,validation,,,,,,,,,,,,,,
-BiLSTM_L1_test,,BiLSTM,Pair B,L1,test,,,,,,,,,,,,,,
-BiLSTM_L2_validation,,BiLSTM,Pair B,L2,validation,,,,,,,,,,,,,,
-BiLSTM_L2_test,,BiLSTM,Pair B,L2,test,,,,,,,,,,,,,,
-BiLSTM_L3_validation,,BiLSTM,Pair B,L3,validation,,,,,,,,,,,,,,
-BiLSTM_L3_test,,BiLSTM,Pair B,L3,test,,,,,,,,,,,,,,
+BiLSTM_L0_validation,2026-12-09 10:37:18,BiLSTM,Pair B,L0,validation,0.74967,0.762409,0.74852,0.751274,0.803514,0.781405,0.664093,0.802401,0.795569,0.64759,0.80463,0.767736,0.681458,"Seed 42, best epoch 1, parameters {'units': 64, 'learning_rate': 0.001}"
+BiLSTM_L0_test,2026-12-09 10:37:18,BiLSTM,Pair B,L0,test,0.75255,0.768613,0.751561,0.754475,0.827428,0.786,0.644223,0.82326,0.808642,0.622781,0.831637,0.764591,0.667195,"Seed 42, best epoch 1, parameters {'units': 64, 'learning_rate': 0.001}"
+BiLSTM_L1_validation,2026-12-09 10:37:20,BiLSTM,Pair B,L1,validation,0.758902,0.774088,0.763612,0.756953,0.820896,0.782609,0.673203,0.780467,0.815595,0.694772,0.865741,0.752187,0.652932,"Seed 42, best epoch 1, parameters {'units': 64, 'learning_rate': 0.001}"
+BiLSTM_L1_test,2026-12-09 10:37:20,BiLSTM,Pair B,L1,test,0.766726,0.781752,0.769761,0.766248,0.832085,0.789178,0.678914,0.794613,0.83029,0.68438,0.873265,0.751946,0.673534,"Seed 42, best epoch 1, parameters {'units': 64, 'learning_rate': 0.001}"
+BiLSTM_L2_validation,2026-12-09 10:37:21,BiLSTM,Pair B,L2,validation,0.768695,0.779562,0.767924,0.770679,0.821656,0.785894,0.698535,0.807692,0.8159,0.68018,0.836111,0.758017,0.717908,"Seed 42, best epoch 2, parameters {'units': 64, 'learning_rate': 0.001}"
+BiLSTM_L2_test,2026-12-09 10:37:22,BiLSTM,Pair B,L2,test,0.76956,0.781022,0.768239,0.772467,0.822558,0.795156,0.690964,0.815455,0.825996,0.663265,0.829787,0.766537,0.721078,"Seed 42, best epoch 2, parameters {'units': 64, 'learning_rate': 0.001}"
+BiLSTM_L3_validation,2026-12-09 10:37:23,BiLSTM,Pair B,L3,validation,0.785429,0.798905,0.791151,0.782082,0.837168,0.809335,0.709784,0.801695,0.827411,0.744348,0.875926,0.792031,0.678288,"Seed 42, best epoch 2, parameters {'units': 64, 'learning_rate': 0.001}"
+BiLSTM_L3_test,2026-12-09 10:37:23,BiLSTM,Pair B,L3,test,0.787794,0.80219,0.790186,0.786086,0.849661,0.810226,0.703493,0.829806,0.819085,0.721667,0.87049,0.801556,0.686212,"Seed 42, best epoch 2, parameters {'units': 64, 'learning_rate': 0.001}"
