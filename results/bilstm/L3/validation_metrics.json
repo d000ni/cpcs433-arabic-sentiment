@@ -1,0 +1,31 @@
+{
+  "model": "BiLSTM",
+  "pair": "Pair B",
+  "level": "L3",
+  "split": "validation",
+  "macro_f1": 0.785429,
+  "accuracy": 0.798905,
+  "macro_precision": 0.791151,
+  "macro_recall": 0.782082,
+  "per_class": {
+    "negative": {
+      "precision": 0.801695,
+      "recall": 0.875926,
+      "f1": 0.837168,
+      "support": 1080
+    },
+    "neutral": {
+      "precision": 0.827411,
+      "recall": 0.792031,
+      "f1": 0.809335,
+      "support": 1029
+    },
+    "positive": {
+      "precision": 0.744348,
+      "recall": 0.678288,
+      "f1": 0.709784,
+      "support": 631
+    }
+  },
+  "notes": "Seed 42, best epoch 2, parameters {'units': 64, 'learning_rate': 0.001}"
+}

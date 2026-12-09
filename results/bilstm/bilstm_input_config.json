@@ -1,0 +1,67 @@
+{
+  "max_len": 50,
+  "min_freq": 1,
+  "pad_id": 0,
+  "unk_id": 1,
+  "tokenizer": "whitespace",
+  "fit_partition": "train",
+  "padding": "right",
+  "truncation": "right",
+  "label_map": {
+    "Negative": 0,
+    "Neutral": 1,
+    "Positive": 2
+  },
+  "input_dtype": "int64",
+  "label_dtype": "int64",
+  "levels": [
+    {
+      "level": "L0",
+      "vocabulary_size": 63549,
+      "train_shape": [
+        12784,
+        50
+      ],
+      "validation_shape": [
+        2740,
+        50
+      ]
+    },
+    {
+      "level": "L1",
+      "vocabulary_size": 52797,
+      "train_shape": [
+        12784,
+        50
+      ],
+      "validation_shape": [
+        2740,
+        50
+      ]
+    },
+    {
+      "level": "L2",
+      "vocabulary_size": 48199,
+      "train_shape": [
+        12784,
+        50
+      ],
+      "validation_shape": [
+        2740,
+        50
+      ]
+    },
+    {
+      "level": "L3",
+      "vocabulary_size": 20544,
+      "train_shape": [
+        12784,
+        50
+      ],
+      "validation_shape": [
+        2740,
+        50
+      ]
+    }
+  ]
+}

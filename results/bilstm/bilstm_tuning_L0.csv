@@ -1,0 +1,5 @@
+trial,units,learning_rate,best_epoch,val_macro_f1,epochs_run,elapsed_seconds,stop_reason,history
+4,64,0.001,1,0.7496702841694343,4,17.401393894999956,patience,tuning/trial_4_history.csv
+2,32,0.001,1,0.7401504452992094,4,17.850969983999903,patience,tuning/trial_2_history.csv
+3,64,0.0003,2,0.7054852074390755,5,21.297480679000273,patience,tuning/trial_3_history.csv
+1,32,0.0003,2,0.701617750638837,5,24.601526001999673,patience,tuning/trial_1_history.csv
