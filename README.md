@@ -136,9 +136,7 @@ cd cpcs433-arabic-sentiment
 The project declares Python >=3.11 and <3.15 in `pyproject.toml`. Use separate
 environments when necessary because the original preparation, SVM and BiLSTM runs
 used different software environments. Linux or WSL is recommended for full data
-preparation. The historical filename `data/raw/.gitkeep.` is not compatible with
-Windows checkout; if it is still present, use Linux/WSL or a ZIP copy with that
-placeholder omitted until the repository owner corrects it.
+preparation.
 
 ### Option A — Review results and rerun comparative analysis (no training)
 
@@ -176,11 +174,10 @@ results, verifies the metrics and test alignment, and regenerates comparative ou
 
 Use a separate compatible environment and install the declared project dependencies
 from `pyproject.toml` (the repository does not contain a `requirements.txt` file).
-Notebook 02 also imports `emoji`, which is not explicitly listed in `pyproject.toml`.
+
 
 ```bash
 python -m pip install -e .
-python -m pip install emoji
 camel_data -i morphology-db-msa-r13
 camel_data -i disambig-mle-calima-msa-r13
 ```
